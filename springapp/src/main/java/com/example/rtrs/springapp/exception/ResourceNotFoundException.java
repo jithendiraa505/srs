@@ -1,0 +1,7 @@
+package com.example.rtrs.springapp.exception;
+
+public class ResourceNotFoundException extends RuntimeException {
+    public ResourceNotFoundException(String message) {
+        super(message);
+    }
+}

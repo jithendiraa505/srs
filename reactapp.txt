@@ -1,0 +1,57 @@
+reactapp/
+ └── src/
+     ├── assets/                     # Static files (images, logos, icons)
+     │
+     ├── components/                 # Reusable UI components
+     │    ├── Navbar.jsx
+     │    ├── Footer.jsx
+     │    ├── RestaurantCard.jsx
+     │    ├── ReservationForm.jsx
+     │    ├── DashboardCard.jsx
+     │    └── NotificationBell.jsx
+     │
+     ├── pages/                      # Role-based pages
+     │    ├── auth/                  # FR1: Authentication
+     │    │    ├── Login.jsx
+     │    │    └── Register.jsx
+     │    │
+     │    ├── customer/              # Customer role
+     │    │    ├── CustomerDashboard.jsx   # FR6
+     │    │    ├── RestaurantList.jsx      # FR3
+     │    │    ├── RestaurantDetail.jsx    # FR4
+     │    │    └── MyReservations.jsx      # FR6, FR10.1
+     │    │
+     │    ├── owner/                 # Restaurant Owner role
+     │    │    ├── OwnerDashboard.jsx      # FR5, FR7
+     │    │    ├── CreateRestaurant.jsx    # FR2.1
+     │    │    ├── ManageTables.jsx        # FR7.2
+     │    │    └── ManageReservations.jsx  # FR5, FR10.2
+     │    │
+     │    └── admin/                 # Admin role
+     │         ├── AdminDashboard.jsx      # FR11
+     │         ├── ManageUsers.jsx         # FR9
+     │         └── ManageRestaurants.jsx   # FR2.3, FR9.4
+     │
+     ├── routes/                     # Central routing + RBAC
+     │    ├── AppRoutes.jsx
+     │    └── ProtectedRoute.jsx
+     │
+     ├── services/                   # API integration layer
+     │    └── api.js                 # Axios instance + all API calls
+     │
+     ├── context/                    # Global state (Auth & Role)
+     │    └── AuthContext.jsx
+     │
+     ├── hooks/                      # Custom React hooks
+     │    ├── useAuth.js             # Get user/role
+     │    └── useNotifications.js    # FR8
+     │
+     ├── utils/                      # Helper functions
+     │    ├── auth.js                # JWT helpers, role checks
+     │    └── validators.js          # Input validations
+     │
+     ├── styles/                     # Tailwind/global overrides
+     │    └── index.css
+     │
+     ├── App.js                      # Root component
+     └── index.js                    # Entry point
